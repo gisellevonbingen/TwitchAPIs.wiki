@@ -1,6 +1,8 @@
-Twitch API (New, V5) C# Wrapper
+### Twitch API (New, V5) C# Wrapper
 
 'Test' project has simple example
+
+Reference is here. [Twitch Developers Reference](https://dev.twitch.tv/docs/api/reference/)
 
 Support functions
 * [OAuthAuthorization](../OAuthAuthorization)
